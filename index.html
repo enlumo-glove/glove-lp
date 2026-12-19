@@ -313,6 +313,55 @@
     }
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 
+    /* 2026-12 トップ改修 */
+    header{padding-top:6px;padding-bottom:6px}
+    header .brand-lockup{height:76px}
+    .hero{min-height:100svh;padding:116px clamp(24px,5vw,84px) 28px;display:flex;align-items:stretch}
+    .hero-inner{display:flex;flex-direction:column;align-items:center;gap:14px;max-width:1100px;text-align:center}
+    .hero-text{text-align:center}
+    .hero h1{font-size:clamp(30px,3.4vw,48px);margin-bottom:14px}
+    .hero-text p{font-size:17px;line-height:1.9;margin-bottom:0}
+    .glove-box{flex:1 1 auto;min-height:0;width:100%;display:flex;align-items:center;justify-content:center}
+    .hero-glove{width:auto;max-width:min(100%,640px);height:100%;max-height:calc(100svh - 470px);min-height:220px;object-fit:contain}
+    .hero-actions{justify-content:center}
+    .products .product-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .products .product-visual{height:280px}
+    .products .product-content h3{margin-bottom:6px}
+    .products .product-copy{min-height:0;margin-bottom:0}
+    .sp-br{display:none}
+    section[id]{scroll-margin-top:80px}
+    .flow-steps{list-style:none;display:flex;gap:0;margin:0;padding:0}
+    .flow-step{flex:1;min-width:0;position:relative;background:#3b3027;color:#fff;text-align:center;
+      padding:22px 34px 22px 46px;clip-path:polygon(0 0,calc(100% - 26px) 0,100% 50%,calc(100% - 26px) 100%,0 100%,26px 50%);margin-left:-18px}
+    .flow-step:first-child{margin-left:0;padding-left:28px;clip-path:polygon(0 0,calc(100% - 26px) 0,100% 50%,calc(100% - 26px) 100%,0 100%)}
+    .flow-step:nth-child(2){background:#5a4632}.flow-step:nth-child(3){background:#7a5f40}.flow-step:nth-child(4){background:#9a7652}
+    .flow-step .step{color:#f0dcc0;font-size:12px;letter-spacing:2px}
+    .flow-step h3{font-size:17px;font-weight:600;margin:6px 0 4px;line-height:1.4}
+    .flow-step p{font-size:12px;color:#f3e9dc;line-height:1.5}
+    @media(max-width:850px){
+      header{padding-top:4px;padding-bottom:4px}
+      header .brand-lockup{height:48px;width:150px}
+      .hero{padding:76px 20px 20px;min-height:100svh}
+      .hero-inner{gap:10px}
+      .hero-text{text-align:center}
+      .hero h1{font-size:clamp(22px,6.6vw,32px);margin-bottom:10px}
+      .hero-text p{font-size:14px;line-height:1.85}
+      .hero-text p br{display:inline}
+      .hero-glove{max-width:100%;max-height:calc(100svh - 330px);min-height:180px}
+      .hero-actions{gap:8px}
+      .products .product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .products .product-visual{height:auto}
+      .products .product-copy{display:block;font-size:11px;line-height:1.6}
+      .products .product-content h3{min-height:0;font-size:14px}
+      .sp-br{display:inline}
+      .products .section-lead{font-size:13px}
+      .flow-step{padding:14px 12px 14px 20px;margin-left:-10px;
+        clip-path:polygon(0 0,calc(100% - 12px) 0,100% 50%,calc(100% - 12px) 100%,0 100%,12px 50%)}
+      .flow-step:first-child{padding-left:10px;clip-path:polygon(0 0,calc(100% - 12px) 0,100% 50%,calc(100% - 12px) 100%,0 100%)}
+      .flow-step .step{font-size:9px;letter-spacing:.5px}
+      .flow-step h3{font-size:12px;margin:3px 0 2px;word-break:keep-all;overflow-wrap:anywhere}
+      .flow-step p{font-size:9px}
+    }
   </style>
 <link rel="stylesheet" href="./brand.css"></head>
 <body>
@@ -331,7 +380,6 @@
   <nav>
     <a href="#products">商品</a>
     <a href="#flow">ご注文の流れ</a>
-    <a href="./custom/" class="sim-btn header-btn">カスタマイズ</a>
   </nav>
 </header>
 
@@ -339,118 +387,82 @@
     <section class="hero">
       <div class="hero-inner">
         <div class="hero-text">
-          <div class="eyebrow">ENLUMO BASEBALL GLOVE</div>
-          <h1>野球人生のストーリーを、<br>
-            人生最高の贈り物に。
-          </h1>
-          <p>結婚式、還暦祝い、マネージャーへの感謝に。自分のためにも。<br>
-          名前・日付・想いを刻んだ、世界にひとつのグローブを。</p>
-          <div class="hero-actions">
-            <a href="./custom/" class="main-btn sim-cta" onclick="track('hero_simulator')">グローブをシミュレーションする →</a>
-            <a href="#products" class="sub-link" onclick="track('hero_products')">どんなグローブがあるか見る ↓</a>
-          </div>
+          <h1>あなただけの想いを、<br>野球グローブに込めて。</h1>
+          <p>野球グローブは、あなたの野球人生の一部。<br>
+          そんなグローブに想いを込めて、大切な人へ贈る。<br>
+          私たちは、そんな体験をつくりたいと思っています。</p>
         </div>
         <div class="glove-box">
-  <img
-    src="./enlumo-photo-gold-hero.webp"
-    alt="ENLUMO オリジナルグローブ"
-    class="hero-glove"
-  >
-</div>
+          <img src="./enlumo-photo-gold-hero.webp" alt="ENLUMO オリジナルグローブ" class="hero-glove" fetchpriority="high">
+        </div>
+        <div class="hero-actions">
+          <a href="./custom/" class="main-btn sim-cta" onclick="track('hero_simulator')">グローブをシミュレーションする →</a>
+          <a href="#products" class="sub-link" onclick="track('hero_products')">どんな贈り方があるか見る ↓</a>
+        </div>
       </div>
     </section>
 
     <section class="products" id="products">
       <div class="container">
-        <h2 class="section-title">想いに合わせて選ぶグローブ</h2>
+        <h2 class="section-title">様々な場面で、<br class="sp-br">野球グローブを贈り物に。</h2>
         <p class="section-lead">人生の節目に、支えてくれた人に。そして、自分自身に。</p>
         <div class="product-grid">
-
           <article class="product-card">
-            <div class="product-visual wedding-visual">
-  <span class="popular-badge">PINK STITCH / GOLD LACE</span>
-
-  <img
-    src="./enlumo-photo-gold-hero.webp"
-    alt="ENLUMO 結婚式用グローブ"
-    class="wedding-glove-img"
-  >
-</div>
+            <div class="product-visual"><img src="./enlumo-photo-gold-hero.webp" alt="ENLUMO 結婚式用グローブ" loading="lazy"></div>
             <div class="product-content">
-              <div class="product-label">WEDDING GLOVE</div>
               <h3>結婚式用グローブ</h3>
               <p class="product-copy">二人の名前、記念日、メッセージを刻む。結婚という人生のスタートを、二人だけのグローブに。</p>
-              <div class="colors">PINK / BLUE / RED / YELLOW / BLACK</div>
-              <div class="color-dots"><i class="dot white"></i><i class="dot blue"></i><i class="dot red"></i><i class="dot yellow"></i><i class="dot black"></i><i class="dot purple"></i><i class="dot lime"></i></div>
             </div>
           </article>
-
           <article class="product-card">
-            <div class="product-visual graduation-visual">
-              <span class="popular-badge">60TH BIRTHDAY</span>
-              <img src="./enlumo-kanreki-red-white.webp"
-                   alt="ENLUMO 還暦祝いのグローブ"
-                   class="graduation-glove-img">
-            </div>
+            <div class="product-visual"><img src="./enlumo-kanreki-red-white.webp" alt="ENLUMO 還暦祝いグローブ" loading="lazy"></div>
             <div class="product-content">
-              <div class="product-label">60TH BIRTHDAY GLOVE</div>
-              <h3>還暦祝いのグローブ</h3>
-              <p class="product-copy">60年の歩みに、ありがとう。名前や記念日、感謝のメッセージを刻み、これまでの人生と新たな門出を祝う特別な贈り物。</p>
-              <div class="colors">WHITE / BLUE / RED / YELLOW / BLACK</div>
-              <div class="color-dots"><i class="dot white"></i><i class="dot blue"></i><i class="dot red"></i><i class="dot yellow"></i><i class="dot black"></i><i class="dot purple"></i><i class="dot lime"></i></div>
+              <h3>還暦祝いグローブ</h3>
+              <p class="product-copy">60年の歩みに、ありがとう。感謝の言葉を刻み、これまでの人生と新たな門出を祝う贈り物に。</p>
             </div>
           </article>
-
           <article class="product-card">
-            <div class="product-visual graduation-visual">
-              <span class="popular-badge">MINT STITCH / MINT LACE</span>
-              <img src="./enlumo-photo-mint-hero.webp"
-                   alt="ENLUMO マネージャーへのプレゼント"
-                   class="graduation-glove-img">
-            </div>
+            <div class="product-visual"><img src="./enlumo-photo-mint-hero.webp" alt="ENLUMO マネージャーへのプレゼント" loading="lazy"></div>
             <div class="product-content">
-              <div class="product-label">THANK YOU, MANAGER</div>
               <h3>マネージャーへのプレゼント</h3>
-              <p class="product-copy">いつもチームを支えてくれたあなたへ。名前やチーム名、感謝の言葉を刻み、仲間みんなの想いを贈る。</p>
-              <div class="colors">WHITE / BLUE / RED / YELLOW / BLACK</div>
-              <div class="color-dots"><i class="dot white"></i><i class="dot blue"></i><i class="dot red"></i><i class="dot yellow"></i><i class="dot black"></i><i class="dot purple"></i><i class="dot lime"></i></div>
+              <p class="product-copy">いつもチームを支えてくれたあなたへ。チーム名や感謝の言葉を刻み、仲間みんなの想いを贈る。</p>
             </div>
           </article>
-
-
-
-          <article class="product-card" id="myglove">
-            <div class="product-visual personal-visual">
-              <span class="popular-badge">FOR YOURSELF | ECRU</span>
-              <img src="./custom/photo-front.webp"
-                   alt="ENLUMO 自分のためのグローブ"
-                   class="personal-glove-img">
-            </div>
+          <article class="product-card">
+            <div class="product-visual"><img src="./enlumo-graduation-glove.webp" alt="ENLUMO 卒団・引退の記念グローブ" loading="lazy"></div>
             <div class="product-content">
-              <div class="product-label">MY GLOVE</div>
+              <h3>卒団・引退の記念グローブ</h3>
+              <p class="product-copy">最後の試合まで、よく頑張った。背番号や日付を刻んで、野球を続けてきた日々の証に。</p>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-visual"><img src="./enlumo-personal-glove.webp" alt="ENLUMO 父の日・誕生日のグローブ" loading="lazy"></div>
+            <div class="product-content">
+              <h3>父の日・誕生日のグローブ</h3>
+              <p class="product-copy">野球を教えてくれたお父さんへ、野球が好きなあの人へ。いつもの「ありがとう」をグローブに。</p>
+            </div>
+          </article>
+          <article class="product-card" id="myglove">
+            <div class="product-visual"><img src="./custom/photo-front.webp" alt="ENLUMO 自分のためのグローブ" loading="lazy"></div>
+            <div class="product-content">
               <h3>自分のためのグローブ</h3>
               <p class="product-copy">誰かに贈るためだけじゃない。好きな色、言葉、番号。自分の「好き」をグローブで表現する。</p>
-              <div class="colors">WHITE / BLUE / RED / YELLOW / BLACK</div>
-              <div class="color-dots"><i class="dot white"></i><i class="dot blue"></i><i class="dot red"></i><i class="dot yellow"></i><i class="dot black"></i><i class="dot purple"></i><i class="dot lime"></i></div>
             </div>
           </article>
-
         </div>
       </div>
     </section>
-
 
     <section class="flow" id="flow">
       <div class="container">
         <h2 class="section-title">ご注文の流れ</h2>
         <p class="section-lead">野球に詳しくなくても大丈夫です。</p>
-        <div class="flow-grid">
-          <div class="flow-card"><div class="step">STEP 01</div><h3>商品を選ぶ</h3><p>用途に合うグローブを選択</p></div>
-          <div class="flow-card"><div class="step">STEP 02</div><h3>色を選ぶ</h3><p>7色から自分らしい色を</p></div>
-          <div class="flow-card"><div class="step">STEP 03</div><h3>想いを入れる</h3><p>名前・日付・メッセージ</p></div>
-          <div class="flow-card"><div class="step">STEP 04</div><h3>LINEで確認・製作</h3><p>仕様・納期の確認後に製作</p></div>
-          <div class="flow-card"><div class="step">STEP 05</div><h3>お届け</h3><p>大切に梱包してお届け</p></div>
-        </div>
+        <ol class="flow-steps">
+          <li class="flow-step"><span class="step">STEP 1</span><h3>贈り方を<br class="sp-br">選ぶ</h3><p>場面に合うグローブを選択</p></li>
+          <li class="flow-step"><span class="step">STEP 2</span><h3>色と想いを<br class="sp-br">決める</h3><p>色・名前・日付・メッセージ</p></li>
+          <li class="flow-step"><span class="step">STEP 3</span><h3>LINEで<br class="sp-br">確認</h3><p>仕様・納期を確認して製作</p></li>
+          <li class="flow-step"><span class="step">STEP 4</span><h3>お届け</h3><p>大切に梱包してお届け</p></li>
+        </ol>
       </div>
     </section>
 

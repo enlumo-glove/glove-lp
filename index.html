@@ -281,6 +281,25 @@
       .hero .main-btn{width:100%;max-width:360px;min-height:52px;text-align:center;font-size:16px}
       .glove-box{min-height:0}.hero-glove{width:100%;max-width:440px;max-height:380px;object-fit:contain}
     }
+    /* スマホ：4つのグローブを2×2で一覧できるように */
+    @media(max-width:850px){
+      .products .product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+      .products .product-card{border-radius:14px;box-shadow:0 6px 18px rgba(0,0,0,.06)}
+      .products .product-visual{height:auto;aspect-ratio:1/1;padding:12px}
+      .products .popular-badge{display:none}
+      .products .product-content{padding:12px 12px 14px}
+      .products .product-label{font-size:9px;letter-spacing:1.5px;margin-bottom:3px}
+      .products .product-content h3{font-size:15px;line-height:1.4;margin-bottom:4px;font-weight:600}
+      .products .product-copy,.products .colors,.products .premium{display:none}
+      .products .price{font-size:16px;margin:4px 0 2px}
+      .products .tax{font-size:10px}
+      .products .color-dots{gap:4px;margin:6px 0 10px;flex-wrap:wrap}
+      .products .dot{width:11px;height:11px}
+      .products .product-content .purchase-btn{padding:10px 4px;font-size:11px;letter-spacing:0;line-height:1.35;border-radius:999px;word-break:keep-all;overflow-wrap:anywhere}
+      .products .product-content h3{min-height:2.8em}
+      .products .section-title{font-size:clamp(21px,6vw,28px);word-break:keep-all;overflow-wrap:anywhere}
+      .products .section-lead{font-size:14px}
+    }
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 
   </style>

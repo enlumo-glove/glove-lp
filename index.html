@@ -325,7 +325,8 @@
     .hero-glove{width:auto;max-width:min(100%,640px);height:100%;max-height:calc(100svh - 450px);min-height:220px;object-fit:contain}
     .hero-actions{justify-content:center}
     .hero-glove{mix-blend-mode:multiply;filter:none}
-    .hero-text p+p{margin-top:12px}
+    .hero-partner{font-size:17px;line-height:1.9;color:#4a4038;margin:0}
+    @media(max-width:850px){.hero-partner{font-size:14px;line-height:1.85}}
     .products .product-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
     .products .product-visual{height:280px}
     .products .product-content h3{margin-bottom:6px}
@@ -397,15 +398,15 @@
     <section class="hero">
       <div class="hero-inner">
         <div class="hero-text">
-          <h1>野球グローブに<br class="sp-br">想いを込めて。</h1>
+          <h1>野球グローブに<br class="sp-br">想いを込めて</h1>
           <p>私たちが届けたいのは、グローブそのものではなく、<br>
           大切な人に想いを伝える「きっかけ」です。</p>
-          <p>グローブは野球をする人にとって<br class="sp-br">大事な「パートナー」。<br>
-          だからこそ人生の「パートナー」にもなり得るのです。</p>
         </div>
         <div class="glove-box">
           <img src="./enlumo-hero-family.webp" alt="家族の似顔絵と名前を刺繍したENLUMOのグローブ" class="hero-glove" width="574" height="618" fetchpriority="high">
         </div>
+        <p class="hero-partner">グローブは野球をする人にとって<br class="sp-br">大事な「パートナー」。<br>
+        だからこそ人生の「パートナー」にもなり得るのです。</p>
         <div class="hero-actions">
           <a href="./custom/" class="main-btn sim-cta" onclick="track('hero_simulator')">グローブをシミュレーションする →</a>
           <a href="#products" class="sub-link" onclick="track('hero_products')">どんな贈り方があるか見る ↓</a>
